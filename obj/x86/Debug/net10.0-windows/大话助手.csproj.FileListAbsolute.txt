@@ -1,0 +1,16 @@
+C:\Users\zf\Desktop\C#项目\大话助手\bin\x86\Debug\net10.0-windows\大话助手.exe
+C:\Users\zf\Desktop\C#项目\大话助手\bin\x86\Debug\net10.0-windows\大话助手.deps.json
+C:\Users\zf\Desktop\C#项目\大话助手\bin\x86\Debug\net10.0-windows\大话助手.runtimeconfig.json
+C:\Users\zf\Desktop\C#项目\大话助手\bin\x86\Debug\net10.0-windows\大话助手.dll
+C:\Users\zf\Desktop\C#项目\大话助手\bin\x86\Debug\net10.0-windows\大话助手.pdb
+C:\Users\zf\Desktop\C#项目\大话助手\obj\x86\Debug\net10.0-windows\大话助手.Form1.resources
+C:\Users\zf\Desktop\C#项目\大话助手\obj\x86\Debug\net10.0-windows\大话助手.csproj.GenerateResource.cache
+C:\Users\zf\Desktop\C#项目\大话助手\obj\x86\Debug\net10.0-windows\大话助手.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\zf\Desktop\C#项目\大话助手\obj\x86\Debug\net10.0-windows\大话助手.AssemblyInfoInputs.cache
+C:\Users\zf\Desktop\C#项目\大话助手\obj\x86\Debug\net10.0-windows\大话助手.AssemblyInfo.cs
+C:\Users\zf\Desktop\C#项目\大话助手\obj\x86\Debug\net10.0-windows\大话助手.csproj.CoreCompileInputs.cache
+C:\Users\zf\Desktop\C#项目\大话助手\obj\x86\Debug\net10.0-windows\大话助手.dll
+C:\Users\zf\Desktop\C#项目\大话助手\obj\x86\Debug\net10.0-windows\refint\大话助手.dll
+C:\Users\zf\Desktop\C#项目\大话助手\obj\x86\Debug\net10.0-windows\大话助手.pdb
+C:\Users\zf\Desktop\C#项目\大话助手\obj\x86\Debug\net10.0-windows\大话助手.genruntimeconfig.cache
+C:\Users\zf\Desktop\C#项目\大话助手\obj\x86\Debug\net10.0-windows\ref\大话助手.dll
